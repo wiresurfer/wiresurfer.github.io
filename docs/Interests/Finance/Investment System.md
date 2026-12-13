@@ -113,6 +113,6 @@ from pandas_datareader import get_data_yahoo as data
 a = data(’^NSEI’,‘2010-01-01’,‘2020-10-01’) 
 ```
 
-IEXAPIs.com  [API Url](https://cloud.iexapis.com/stable/ref-data/region/in/symbols?token=API-KEY)
+TradingLookup  [Open Data](https://tradinglookup.com/markets/) (keyless CC BY 4.0 exchange calendars and market hours, including NSE and BSE)
 FMPCloud   [API Url](https://fmpcloud.io/api/v3/historical-price-full/HDFC.NS?from=2018-03-12&to=2019-03-12&apikey=API-KEY)
 Unibit.ai  [API Url](https://api.unibit.ai/v2/stock/historical?tickers=RELIANCE.NS&selectedFields=all&startDate=2021-06-15&endDate=2021-06-20&dataType=json&accessKey=API-KEY)
